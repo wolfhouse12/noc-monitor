@@ -5,13 +5,6 @@
       "url": "https://job-tracker-eosin-two.vercel.app/",
       "history": [
         {
-          "timestamp": "2026-11-26T19:14:14.450692+00:00",
-          "status": "up",
-          "status_code": 200,
-          "response_ms": 1143,
-          "error": null
-        },
-        {
           "timestamp": "2026-11-27T02:15:34.546141+00:00",
           "status": "up",
           "status_code": 200,
@@ -136,29 +129,29 @@
           "status_code": 200,
           "response_ms": 1138,
           "error": null
+        },
+        {
+          "timestamp": "2026-12-05T01:22:08.882202+00:00",
+          "status": "up",
+          "status_code": 200,
+          "response_ms": 1067,
+          "error": null
         }
       ],
       "current_status": "up",
-      "last_checked": "2026-12-04T18:39:11.995428+00:00",
-      "last_response_ms": 1138,
+      "last_checked": "2026-12-05T01:22:08.882202+00:00",
+      "last_response_ms": 1067,
       "last_status_code": 200,
       "last_error": null,
       "uptime_24h_pct": 100.0,
       "uptime_7d_pct": 100.0,
       "ssl_expires": "2027-01-29T11:46:09+00:00",
-      "ssl_checked_date": "2026-12-04"
+      "ssl_checked_date": "2026-12-05"
     },
     "shalhevet": {
       "name": "Shalhevet Community Center",
       "url": "https://shalhevet-website.vercel.app/",
       "history": [
-        {
-          "timestamp": "2026-11-26T19:14:15.594365+00:00",
-          "status": "up",
-          "status_code": 200,
-          "response_ms": 242,
-          "error": null
-        },
         {
           "timestamp": "2026-11-27T02:15:35.709693+00:00",
           "status": "up",
@@ -284,18 +277,25 @@
           "status_code": 200,
           "response_ms": 339,
           "error": null
+        },
+        {
+          "timestamp": "2026-12-05T01:22:09.985344+00:00",
+          "status": "up",
+          "status_code": 200,
+          "response_ms": 113,
+          "error": null
         }
       ],
       "current_status": "up",
-      "last_checked": "2026-12-04T18:39:13.134506+00:00",
-      "last_response_ms": 339,
+      "last_checked": "2026-12-05T01:22:09.985344+00:00",
+      "last_response_ms": 113,
       "last_status_code": 200,
       "last_error": null,
       "uptime_24h_pct": 100.0,
       "uptime_7d_pct": 100.0,
       "ssl_expires": "2027-01-29T11:46:09+00:00",
-      "ssl_checked_date": "2026-12-04"
+      "ssl_checked_date": "2026-12-05"
     }
   },
-  "last_run": "2026-12-04T18:39:13.474131+00:00"
+  "last_run": "2026-12-05T01:22:10.180550+00:00"
 }
