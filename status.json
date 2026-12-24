@@ -5,13 +5,6 @@
       "url": "https://job-tracker-eosin-two.vercel.app/",
       "history": [
         {
-          "timestamp": "2026-12-16T14:55:13.514270+00:00",
-          "status": "up",
-          "status_code": 200,
-          "response_ms": 916,
-          "error": null
-        },
-        {
           "timestamp": "2026-12-16T22:28:44.114017+00:00",
           "status": "up",
           "status_code": 200,
@@ -262,11 +255,18 @@
           "status_code": 200,
           "response_ms": 1029,
           "error": null
+        },
+        {
+          "timestamp": "2026-12-24T16:44:52.694248+00:00",
+          "status": "up",
+          "status_code": 200,
+          "response_ms": 1172,
+          "error": null
         }
       ],
       "current_status": "up",
-      "last_checked": "2026-12-24T09:28:23.123922+00:00",
-      "last_response_ms": 1029,
+      "last_checked": "2026-12-24T16:44:52.694248+00:00",
+      "last_response_ms": 1172,
       "last_status_code": 200,
       "last_error": null,
       "uptime_24h_pct": 100.0,
@@ -278,13 +278,6 @@
       "name": "Shalhevet Community Center",
       "url": "https://shalhevet-website.vercel.app/",
       "history": [
-        {
-          "timestamp": "2026-12-16T14:55:14.431536+00:00",
-          "status": "up",
-          "status_code": 200,
-          "response_ms": 76,
-          "error": null
-        },
         {
           "timestamp": "2026-12-16T22:28:45.085019+00:00",
           "status": "up",
@@ -536,11 +529,18 @@
           "status_code": 200,
           "response_ms": 240,
           "error": null
+        },
+        {
+          "timestamp": "2026-12-24T16:44:53.867464+00:00",
+          "status": "up",
+          "status_code": 200,
+          "response_ms": 191,
+          "error": null
         }
       ],
       "current_status": "up",
-      "last_checked": "2026-12-24T09:28:24.153871+00:00",
-      "last_response_ms": 240,
+      "last_checked": "2026-12-24T16:44:53.867464+00:00",
+      "last_response_ms": 191,
       "last_status_code": 200,
       "last_error": null,
       "uptime_24h_pct": 100.0,
@@ -549,5 +549,5 @@
       "ssl_checked_date": "2026-12-24"
     }
   },
-  "last_run": "2026-12-24T09:28:24.394403+00:00"
+  "last_run": "2026-12-24T16:44:54.059235+00:00"
 }
