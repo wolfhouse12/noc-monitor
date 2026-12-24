@@ -262,11 +262,18 @@
           "status_code": 200,
           "response_ms": 1172,
           "error": null
+        },
+        {
+          "timestamp": "2026-12-24T21:37:30.841391+00:00",
+          "status": "up",
+          "status_code": 200,
+          "response_ms": 1073,
+          "error": null
         }
       ],
       "current_status": "up",
-      "last_checked": "2026-12-24T16:44:52.694248+00:00",
-      "last_response_ms": 1172,
+      "last_checked": "2026-12-24T21:37:30.841391+00:00",
+      "last_response_ms": 1073,
       "last_status_code": 200,
       "last_error": null,
       "uptime_24h_pct": 100.0,
@@ -536,11 +543,18 @@
           "status_code": 200,
           "response_ms": 191,
           "error": null
+        },
+        {
+          "timestamp": "2026-12-24T21:37:31.914830+00:00",
+          "status": "up",
+          "status_code": 200,
+          "response_ms": 128,
+          "error": null
         }
       ],
       "current_status": "up",
-      "last_checked": "2026-12-24T16:44:53.867464+00:00",
-      "last_response_ms": 191,
+      "last_checked": "2026-12-24T21:37:31.914830+00:00",
+      "last_response_ms": 128,
       "last_status_code": 200,
       "last_error": null,
       "uptime_24h_pct": 100.0,
@@ -549,5 +563,5 @@
       "ssl_checked_date": "2026-12-24"
     }
   },
-  "last_run": "2026-12-24T16:44:54.059235+00:00"
+  "last_run": "2026-12-24T21:37:32.043779+00:00"
 }
